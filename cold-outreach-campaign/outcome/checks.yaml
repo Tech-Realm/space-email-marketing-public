@@ -1,0 +1,11 @@
+checks:
+  - name: build-from-fixture
+    run: rm -rf /tmp/lp-cold && mkdir -p /tmp/lp-cold && cp -r outcome/fixtures/* /tmp/lp-cold/ && cd /tmp/lp-cold && python3 $LP_PACK_DIR/code/campaign.py build --prospects prospects.csv --emails emails
+    expect_stdout: "2 drafts"
+  - name: send-refuses-without-approval
+    run: cd /tmp/lp-cold && python3 $LP_PACK_DIR/code/campaign.py send --limit 10; test $? -eq 3
+  - name: dry-run-respects-suppression
+    run: cd /tmp/lp-cold && echo "ok by owner $(date +%F)" > approvals.log && python3 $LP_PACK_DIR/code/campaign.py send --limit 10
+    expect_regex: "DRY-RUN 1 mail"
+rubric:
+  - Every draft has the opt-out line and no unfilled {placeholders}.

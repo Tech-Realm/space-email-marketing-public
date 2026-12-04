@@ -1,0 +1,39 @@
+name: cold-outreach-campaign
+version: 1.0.0
+category: email-marketing
+summary: Small, honest cold-email campaign: prospects CSV -> per-niche drafts -> approval gate -> capped daily sends with opt-out, suppression and a send log. Dry-run by default.
+needs: {env: [MAIL_RELAY_URL, MAIL_RELAY_API_KEY], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: Our own code and spec
+status: tested
+proven: false
+public_candidate: true
+routes:
+  - id: own-smtp-listmonk
+    cost: local
+    description: "Listmonk + our SMTP for larger lists (see cost-saving / self-host-email)"
+    needs: {env: [], tools: [docker]}
+    note: "not measured yet"
+  - id: apps-script-relay
+    cost: subscription
+    description: "campaign.py send --send through apps-script-mail-relay (our Gmail quota)"
+    needs: {env: [MAIL_RELAY_URL, MAIL_RELAY_API_KEY], tools: [python3]}
+    note: "included in the Google account; cap 10-50/day"
+  - id: paid-esp
+    cost: paid
+    description: "ActiveCampaign / Mailchimp only when the client already pays for it"
+    needs: {env: [], tools: []}
+    note: "client's plan"
+level: L0
+outcome_id: "cold-outreach-campaign"
+outcome: "Small, honest cold-email campaign: prospects CSV -> per-niche drafts -> approval gate -> capped daily sends with opt-out, suppression and a send log. Dry-run by default."
+inputs: "see spec/SPEC.md Steps"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: own-smtp-listmonk
+authored_by: agent:content

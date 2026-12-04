@@ -1,0 +1,9 @@
+id: email-marketing-public
+title: "Email & email marketing (public packs)"
+category: messaging-social
+category_title: "Messaging & social"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the email-marketing space: 1 complete public packs."
+license: MIT
+env: [MAIL_RELAY_API_KEY, MAIL_RELAY_URL]
