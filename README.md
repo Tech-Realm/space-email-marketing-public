@@ -9,7 +9,7 @@
 
 | Pack | Version | Summary | Keys (env names) | Checks |
 |---|---|---|---|---|
-| [cold-outreach-campaign](cold-outreach-campaign/) | 1.0.0 | Small, honest cold-email campaign: prospects CSV -> per-niche drafts -> approval gate -> capped daily sends with opt-out, suppression and a send log. Dry-run by default. | MAIL_RELAY_URL, MAIL_RELAY_API_KEY | L1 executed · 3/3 via own-smtp-listmonk · reliability 1/1 |
+| [cold-outreach-campaign](cold-outreach-campaign/) | 1.0.0 | Small, honest cold-email campaign: prospects CSV -> per-niche drafts -> approval gate -> capped daily sends with opt-out, suppression and a send log. Dry-run by default. | MAIL_RELAY_URL, MAIL_RELAY_API_KEY | L2 test-verified · 3/3 via own-smtp-listmonk · reliability 7/7 |
 
 Keys this space uses (names only; values stay in each user's vault): MAIL_RELAY_API_KEY, MAIL_RELAY_URL
 

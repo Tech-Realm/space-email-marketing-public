@@ -3,7 +3,7 @@
     "at": "2026-12-04",
     "cost": {
       "api_usd": null,
-      "compute_secs_avg": 0.95
+      "compute_secs_avg": 0.94
     },
     "env": "darwin-a8f040c2",
     "failed": [],
@@ -16,18 +16,72 @@
         "route": "own-smtp-listmonk",
         "run": "r_926c5c3154",
         "secs": 0.95
+      },
+      {
+        "at": "2026-12-04T17:57:15",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "own-smtp-listmonk",
+        "run": "r_af0270c77e",
+        "secs": 1.75
+      },
+      {
+        "at": "2026-12-04T17:57:16",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "own-smtp-listmonk",
+        "run": "r_0568bbde56",
+        "secs": 0.74
+      },
+      {
+        "at": "2026-12-04T17:57:17",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "own-smtp-listmonk",
+        "run": "r_21044d5a92",
+        "secs": 0.78
+      },
+      {
+        "at": "2026-12-04T18:08:57",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "own-smtp-listmonk",
+        "run": "r_c89f58416d",
+        "secs": 0.79
+      },
+      {
+        "at": "2026-12-04T18:08:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "own-smtp-listmonk",
+        "run": "r_48b8ac14c9",
+        "secs": 0.84
+      },
+      {
+        "at": "2026-12-04T18:08:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "own-smtp-listmonk",
+        "run": "r_b56f792986",
+        "secs": 0.7
       }
     ],
     "inputs": "default",
     "ok": true,
     "passed": 3,
     "reliability": {
-      "ok": 1,
-      "total": 1
+      "ok": 7,
+      "total": 7
     },
     "route": "own-smtp-listmonk",
-    "run": "r_926c5c3154",
-    "secs": 0.95,
+    "run": "r_b56f792986",
+    "secs": 0.7,
     "total": 3
   }
 }

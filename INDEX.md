@@ -15,5 +15,5 @@ Goal: Send a small personalised campaign (10-50/day) to a prospects CSV without 
 - keys: MAIL_RELAY_URL, MAIL_RELAY_API_KEY
 - tools: python3
 - tested with: claude-opus-4
-- checks: L1 executed · 3/3 via own-smtp-listmonk · reliability 1/1
+- checks: L2 test-verified · 3/3 via own-smtp-listmonk · reliability 7/7
 <!-- lp:generated:end -->
